@@ -1,0 +1,7 @@
+*.oa binary
+*.dm binary
+.oalib binary
+*.sh text eol=lf
+*.il text eol=lf
+*.py text eol=lf
+initial/scripts/cad text eol=lf

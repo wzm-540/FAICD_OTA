@@ -1,0 +1,5 @@
+DEFINE analogLib $CDS_HOME/tools/dfII/etc/cdslib/artist/analogLib
+DEFINE cdsDefTechLib $CDS_HOME/tools/dfII/etc/cdsDefTechLib
+DEFINE basic $CDS_HOME/tools/dfII/etc/cdslib/basic
+DEFINE gpdk045 /ALL_PDK/gpdk045_v_6_0/gpdk045
+DEFINE FAIC_Initial ./FAIC_Initial

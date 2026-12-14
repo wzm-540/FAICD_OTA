@@ -1,0 +1,8 @@
+Supply=1.2 LoadC=2p VCM=0.65 BN=0.48 BP=0.71 B1=0.82 B2=0.41
+W12=9.5u L12=2u
+W34=10u L34=1u
+W56=10u L56=4u
+W78=10u L78=1u
+W910=8u L910=1u
+W11=9u L11=2u
+Vlo=0.55 Vhi=0.75 Vsig=20u

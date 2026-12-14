@@ -1,0 +1,11 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")/.."
+export TMPDIR="$PWD/tmp" CDS_LOG_PATH="$PWD/logs"
+mkdir -p "$TMPDIR" logs results raw
+f=logs/$1_$(date +%Y%m%d_%H%M%S)
+virtuoso -nograph -nocdsinit -log "$f.log" -replay "scripts/$1.il" > "$f.stdout" 2>&1
+grep -E 'BOUND|PART |\*Error|\*Warning|error\(s\)|FAIC_OK' "$f.log" | tail -30
+if [[ $1 == netlist ]]; then
+  grep -q "FAIC_OK" "$f.log" && ! grep -Eq "ERROR |\*Error\*" "$f.log" || exit 1
+fi
