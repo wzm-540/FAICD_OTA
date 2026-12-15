@@ -5,3 +5,6 @@
 *.il text eol=lf
 *.py text eol=lf
 initial/scripts/cad text eol=lf
+
+*.pdf binary
+*.docx binary
