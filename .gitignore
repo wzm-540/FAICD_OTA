@@ -34,3 +34,27 @@
 !/initial/FAIC_Initial/OTA_Core/symbol/symbol.oa
 !/initial/FAIC_Initial/*/*/master.tag
 !/initial/FAIC_Initial/*/*/data.dm
+
+# Integrated bias, final testbenches and deliverables
+!/initial/FAIC_Initial/OTA_Bias/
+!/initial/FAIC_Initial/OTA_Final/
+!/initial/FAIC_Initial/FB_DC_AC/
+!/initial/FAIC_Initial/FB_STB/
+!/initial/FAIC_Initial/FB_Noise/
+!/initial/FAIC_Initial/FB_SR/
+!/initial/FAIC_Initial/FB_Transient/
+!/initial/FAIC_Initial/OTA_Bias/symbol/
+!/initial/FAIC_Initial/OTA_Final/symbol/
+!/initial/params/real.txt
+!/initial/params/balanced.txt
+!/initial/scripts/final_net.il
+!/initial/scripts/real.py
+!/initial/scripts/real_measure.py
+!/initial/scripts/reproduce.sh
+!/submission/
+/submission/*
+!/submission/FAICD_OTA_Report.docx
+!/submission/FAICD_OTA_Report.pdf
+
+!/initial/FAIC_Initial/OTA_Bias/symbol/symbol.oa
+!/initial/FAIC_Initial/OTA_Final/symbol/symbol.oa
